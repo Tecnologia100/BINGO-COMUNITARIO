@@ -1,0 +1,6 @@
+{
+  "name": "Bingo Comunitario",
+  "description": "Aplicación para control y venta de tablas de Bingo comunitario en tiempo real con lector de códigos de barras, vista de administrador y sincronización con Google Sheets.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
